@@ -1,0 +1,51 @@
+## Instalação/Configurar
+
+### Siga os passos abaixo para rodar o projeto via Docker:
+
+1. Clonar o repositório:
+
+   ```sh
+   git clone https://github.com/Bruno3004/Sistema-Gerenciamento-Escolar.git
+   ```
+
+2. Entrar na pasta do projeto:
+
+   ```sh
+   cd Sistema-Gerenciamento-Escolar
+   ```
+
+3. Criar o arquivo `.env` na raiz do projeto copiando o .env.example:
+
+   > No windows:
+
+   ```ini
+   copy .env.example .env
+   ```
+
+   > No linux
+
+   ```ini
+   cp .env.example .env
+   ```
+
+4. Subir a aplicação com Docker Compose:
+
+   ```sh
+   docker compose up --build
+   ```
+
+   > ou, dependendo da versão do Docker:
+   >
+   > - Usuários com versões **mais antigas** ou com Docker Compose instalado separadamente usam:
+
+   ```sh
+   docker-compose up --build
+   ```
+
+   > - Usuários com **Docker moderno** devem usar:
+
+   ```sh
+   docker compose up --build
+   ```
+
+Observação: ./Insomnia_Collection.yml pode ser utilizado no insomnia
