@@ -39,7 +39,7 @@ Antes de começar, certifique-se de ter o seguinte instalado em sua máquina:
 1.  Navegue para o diretório do projeto clonado:
 
     ```bash
-    cd compare-names-app
+    cd Sistema-Gerenciamento-Escolar
     ```
 
 2.  Crie e mude para uma nova branch com um nome descritivo (ex: `feat/adicionar-nova-funcionalidade`, `fix/corrigir-bug-x`):
